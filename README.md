@@ -4,10 +4,11 @@
 
 # proofcut
 
+### Spec-First Formal Verification Skill for AI Coding Agents
+
 **No vibe coding. No vibe proving. Proof isn't a blanket — it's a scalpel.**
 
-*Progressive, spec-first formal verification skill for AI coding agents.*<br/>
-*Slice the 10% kernel that can actually kill your system. Red-team &amp; freeze the spec. Trip circuit breakers on solver stalls.*
+*Slice the 10% kernel that can actually kill your system. Lock contracts in `proofs/contracts/`, red-team specs against reward hacking, and verify with **Verus · Kani · TLA+ · Lean 4 · CBMC · Frama-C · Dafny · SPARK · Certora**.*
 
 <p>
   <kbd>Gemini · Codex · Open Agent Skills</kbd>&nbsp;
@@ -152,10 +153,15 @@ proofcut/
 
 ## Quick Start
 
-Drop the `proofcut/` folder into your agent's skills directory:
+Clone `W-Mai/proofcut` directly into your coding agent's skills directory:
 
-- **Gemini / Antigravity**: `~/.gemini/skills/proofcut/` (or upload `proofcut.zip` / point directly to `SKILL.md`)
-- **Codex / Open Agent Skills**: `~/.agents/skills/proofcut/`
+```bash
+# Gemini CLI / Antigravity
+gh repo clone W-Mai/proofcut ~/.gemini/skills/proofcut
+
+# Codex / Open Agent Skills
+gh repo clone W-Mai/proofcut ~/.agents/skills/proofcut
+```
 
 ### Dare Your Agent With This
 

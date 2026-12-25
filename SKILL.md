@@ -1,6 +1,6 @@
 ---
 name: proofcut
-description: Why prove the whole repo when only 10% matters? Progressive, heuristic spec-first formal verification skill that slices specs, isolates verifiable kernels, enforces a mandatory spec-freeze & anti-gaming audit gate, and guides AI agents across industry standards (DO-178C, ISO 26262, EN 50716, IEC 62304, IEC 61508, Common Criteria EAL, DeFi/crypto), 15+ languages, and architectural layers (Kernel vs Library vs Distributed vs App). Use whenever starting a new feature/module/project, designing critical algorithms, refactoring core invariants, or working with requires/ensures, invariants, decreases, Big-O/resource budgets, TLA+, Verus, Kani, CBMC, Frama-C, Dafny, Lean, or Certora.
+description: Progressive, spec-first formal verification skill for AI coding agents — why prove the whole repo when only 10% matters? Slices verifiable 10% kernels from 90% shells, locks contracts in proofs/contracts/ via SHA-256 verification.lock, enforces an anti-gaming red-team cheat test before coding, trips solver circuit breakers on Z3 stalls, and routes across 20+ languages (Rust, C, C++, Ada/SPARK, Zig, Go, TypeScript, Python, Solidity, Move, RTL), 4 architectural layers, and industry standards (DO-178C, ISO 26262, EN 50716, IEC 62304, IEC 61508, Common Criteria EAL, DeFi) using Verus, Kani, TLA+, Lean 4, CBMC, Frama-C, Dafny, Rocq, F*, Stateright, and Certora.
 ---
 # proofcut
 
